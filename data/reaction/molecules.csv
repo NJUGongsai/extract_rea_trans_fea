@@ -1,0 +1,4 @@
+role,raw_smiles,model_smiles,mol_id,sdf_file
+reactant,O=C(O)[C@@H](CO)OP(=O)(O)O,O=C(O)[C@@H](CO)OP(=O)(O)O,4109,features/reaction/molecule_conformation/4109.sdf
+product,C=C(OP(=O)(O)O)C(=O)O,C=C(OP(=O)(O)O)C(=O)O,5780,features/reaction/molecule_conformation/5780.sdf
+product,O,O,5913,features/reaction/molecule_conformation/5913.sdf
